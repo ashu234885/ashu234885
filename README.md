@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Ashutosh Pal 👋
 
-<!--
-**ashu234885/ashu234885** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Dual Degree Student | Computer Science & Engineering
 
-Here are some ideas to get you started:
+🎓 Second-year B.Tech + M.Tech student at NIT Hamirpur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 CGPA: 8.38
+
+### About Me
+
+- Interested in Artificial Intelligence and Machine Learning.
+- Building strong foundations in programming and Data Structures & Algorithms.
+- Exploring Python libraries for data analysis.
+- Interested in research-oriented learning and practical applications of AI/ML.
+
+### Technical Skills
+
+**Programming:** C, C++, Python
+
+**Python Libraries:** NumPy, Pandas (learning)
+
+**Web Technologies:** HTML, CSS
+
+**Core Concepts:** DSA, Object-Oriented Programming
+
+**Tools:** VS Code, Git, GitHub, LeetCode
+
+### Projects
+
+- Weather-Based Heat and Sun Exposure Alert System
+  - SIH project.
+  - Contributed to frontend design and presentation.
+
+- Basic Calculator
+  - Programming fundamentals and arithmetic operations.
+
+### Research Interests
+
+Artificial Intelligence, Machine Learning and Data Science.
+
+### Connect With Me
+
+- GitHub: https://github.com/ashu234885
+-
